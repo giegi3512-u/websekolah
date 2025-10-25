@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendaftaran Sekolah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌟 Pendaftaran Sekolah 2025 🌟</h1>
+    <nav>
+      <a href="#pendaftaran">Pendaftaran</a>
+      <a href="#prestasi">Prestasi</a>
+      <a href="#biaya">Biaya</a>
+      <a href="#ekskul">Ekstrakurikuler</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="pendaftaran" class="card">
+      <h2>Formulir Pendaftaran</h2>
+      <form id="formPendaftaran">
+        <label>Nama Lengkap</label>
+        <input type="text" name="nama" placeholder="Masukkan nama lengkap" required />
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Masukkan email aktif" required />
+
+        <label>Nomor HP</label>
+        <input type="text" name="nohp" placeholder="08xxxxxxxxxx" required />
+
+        <label>Kelas yang Dituju</label>
+        <select name="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="Kelas 7">Kelas 7</option>
+          <option value="Kelas 8">Kelas 8</option>
+          <option value="Kelas 9">Kelas 9</option>
+        </select>
+
+        <button type="submit">Daftar Sekarang</button>
+        <p id="pesan"></p>
+      </form>
+    </section>
+
+    <section id="prestasi" class="card">
+      <h2>Prestasi Sekolah</h2>
+      <div class="grid">
+        <div><img src="WhatsApp Image 2025-10-26 at 00.00.29_50856317.jpg" alt="Prestasi 1"><p>Juara 1 Lomba Sains Nasional</p></div>
+        <div><img src="robotika.jpg" alt="Prestasi 2"><p>Tim Robotika Nasional</p></div>
+        <div><img src="band.jpg" alt="Prestasi 3"><p>Festival Band Antar Sekolah</p></div>
+        <div><img src="mewarnai.jpg" alt="Prestasi 4"><p>Lomba Lukis Daerah</p></div>
+        <div><img src="sepak.jpg" alt="Prestasi 5"><p>Kejuaraan Olahraga Pelajar</p></div>
+      </div>
+    </section>
+
+    <section id="biaya" class="card biaya">
+      <h2>Biaya Pendaftaran</h2>
+      <div class="biaya-content">
+        <img src="pembayaran.jpg" alt="Biaya">
+        <p>Pendaftaran hanya dikenakan biaya sebesar <strong>Rp150.000</strong> untuk administrasi dan perlengkapan awal siswa baru.</p>
+      </div>
+    </section>
+
+    <section id="ekskul" class="card">
+      <h2>Ekstrakurikuler</h2>
+      <div class="grid">
+        <div><img src="basket.jpg" alt="Basket"><p>Basket</p></div>
+        <div><img src="voli.jpg" alt="Voli"><p>Bola Voli</p></div>
+        <div><img src="tari.jpg" alt="Tari"><p>Tari Tradisional</p></div>
+        <div><img src="pds.jpg" alt="Paduan Suara"><p>Paduan Suara</p></div>
+        <div><img src="prm.jpg" alt="Pramuka"><p>Pramuka</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <p>📞 Hubungi kami: <strong>info@sekolahku.sch.id</strong> | Telp: (021) 555-1234</p>
+    <p>© 2025 Sekolah Unggulan Indonesia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
